@@ -1,0 +1,242 @@
+Baik, berikut **rancangan lengkap web CV** yang berisi **Home, Profil, Pendidikan, Pengalaman, Kontak, dan Artikel**, mengambil **referensi gaya dan struktur** dari situs: *syafiraputrinazarina.my.id*, tetapi **tanpa memberikan kode** sesuai permintaan Anda.
+
+---
+
+# ✅ **RANCANGAN WEB CV (Tanpa Code)**
+
+**Menggunakan: HTML + CSS + PHP + Database phpMyAdmin**
+**Style Acuan:** Elegan, profesional, clean, minimalis seperti referensi.
+
+---
+
+# 🌐 **1. Struktur Halaman Utama Website (Home)**
+
+Tampilan awal berisi:
+
+### **Bagian Header (Navbar)**
+
+Menu:
+
+* Home
+* Profil
+* Pendidikan
+* Pengalaman
+* Artikel
+* Kontak
+
+Desain:
+
+* Header putih atau pastel lembut
+* Font elegan (misal: Poppins/Inter)
+* Logo nama di sisi kiri (contoh: *Nama Kamu – Web CV*)
+
+### **Hero Section**
+
+Isi:
+
+* Foto profesional/latar blur soft
+* Nama lengkap
+* Jabatan atau jurusan (misal: *Pelajar RPL – Rekayasa Perangkat Lunak*)
+* Deskripsi singkat 1–2 kalimat
+* Tombol “Lihat Profil”
+
+Gaya:
+
+* Clean, minimalis
+* Background lembut atau gradient tipis
+
+---
+
+# 👤 **2. Halaman Profil**
+
+Berisi:
+
+### **Deskripsi Diri Singkat**
+
+* Nama lengkap
+* Asal sekolah (contoh: SMKN 1 Bawang)
+* Jurusan (RPL)
+* Visi karier singkat
+* Keahlian utama (Programming, UI/UX, Database, dll.)
+
+### **Keahlian (Skill Section)**
+
+* Bar level skill atau icon grid
+* Contoh kategori:
+
+  * Web Development
+  * Database
+  * Design Tools
+  * Soft Skills
+
+### **Foto Profil**
+
+Tata letak dua kolom: foto di kiri, teks di kanan.
+
+---
+
+# 🎓 **3. Halaman Pendidikan**
+
+Data ditampilkan dari database:
+
+**Contoh struktur data pendidikan:**
+
+* Tahun masuk – lulus
+* Nama institusi
+* Program/jurusan
+* Deskripsi singkat
+
+Format tampilan: timeline vertikal agar terlihat modern.
+
+---
+
+# 💼 **4. Halaman Pengalaman**
+
+Semua pengalaman diambil dari database:
+
+**Jenis pengalaman:**
+
+* Pengalaman PKL
+* Proyek sekolah
+* Freelance (jika ada)
+* Kompetisi
+
+**Detail setiap pengalaman:**
+
+* Nama kegiatan
+* Lokasi/instansi
+* Tanggal mulai–selesai
+* Deskripsi tugas
+* Tools yang digunakan
+
+Tampilan: Card modern dengan icon.
+
+---
+
+# 📝 **5. Halaman Artikel**
+
+Artikel diambil dari database dan ditampilkan dalam bentuk daftar:
+
+**Setiap artikel berisi:**
+
+* Judul
+* Tanggal
+* Penulis
+* Cuplikan isi
+* Tombol “Baca Selengkapnya” menuju halaman detail artikel
+
+Style: grid 2 kolom, gambar kecil di kiri atau card blog minimalis.
+
+---
+
+# 📩 **6. Halaman Kontak**
+
+Fitur:
+
+* Form Kirim Pesan (Nama, Email, Pesan → disimpan di database)
+* Informasi kontak pribadi
+
+  * Email
+  * No WA
+  * Alamat sekolah
+* Social media icon (IG, LinkedIn, GitHub)
+
+Tampilan: 2 kolom; form di kiri, info di kanan.
+
+---
+
+# 🗄️ **7. Struktur Database phpMyAdmin (Tanpa Code)**
+
+Gunakan database bernama **cv_web** dengan tabel:
+
+### **Tabel 1: profil**
+
+* id
+* nama
+* deskripsi
+* foto
+* keahlian
+
+### **Tabel 2: pendidikan**
+
+* id
+* tahun_mulai
+* tahun_selesai
+* institusi
+* jurusan
+* deskripsi
+
+### **Tabel 3: pengalaman**
+
+* id
+* nama_kegiatan
+* instansi
+* tanggal_mulai
+* tanggal_selesai
+* deskripsi
+* tools
+
+### **Tabel 4: artikel**
+
+* id
+* judul
+* tanggal
+* penulis
+* isi
+* thumbnail
+
+### **Tabel 5: kontak**
+
+* id
+* nama
+* email
+* pesan
+
+---
+
+# 🎨 **8. Desain UI/UX (Tanpa Code)**
+
+Gaya seperti website referensi:
+
+### **Warna Utama:**
+
+* Putih (#FFFFFF)
+* Biru pastel lembut (#82B4FF)
+* Abu soft (#F2F4F7)
+
+### **Font:**
+
+* Poppins
+* Inter
+* Atau Montserrat
+
+### **Elemen Desain:**
+
+* Padding besar
+* Border-radius lembut
+* Shadow tipis
+* Layout rapi & seimbang
+
+---
+
+# 🛠️ **9. Logika PHP (Deskripsi Tanpa Code)**
+
+* PHP mengambil data dari database untuk ditampilkan ke setiap halaman.
+* Halaman artikel detail mengambil artikel berdasarkan ID dari URL.
+* Form kontak menggunakan PHP untuk menyimpan data ke tabel **kontak**.
+* Halaman admin dapat ditambah (opsional) untuk CRUD artikel, pengalaman, pendidikan.
+
+---
+
+# 📌 Jika ingin, saya bisa buatkan:
+
+✔ versi **dengan code lengkap** (HTML + CSS + PHP + database SQL)
+✔ desain mockup
+✔ struktur folder proyek
+✔ script SQL database
+✔ halaman admin CRUD
+
+---
+
+Jika ingin **dibuatkan semuanya dengan code**, cukup bilang:
+**“buatkan versi dengan code lengkapnya”**
