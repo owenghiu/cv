@@ -7,14 +7,14 @@
 
 body {
     font-family: 'Poppins', 'Inter', sans-serif;
-    background-color: #ffffff;
+    background-color: #f80000;
     color: #333;
     line-height: 1.6;
 }
 
 /* Navigation Styles */
 nav {
-    background-color: #ffffff;
+    background-color: #ff0000;
     padding: 1rem 2rem;
     box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
     position: sticky;
@@ -33,7 +33,7 @@ nav {
 .logo {
     font-size: 1.5rem;
     font-weight: bold;
-    color: #82B4FF;
+    color: #0066ff;
 }
 
 .nav-menu {
